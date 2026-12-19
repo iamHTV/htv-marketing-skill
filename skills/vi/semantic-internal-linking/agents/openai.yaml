@@ -1,0 +1,4 @@
+interface:
+  display_name: "Semantic Internal Linking"
+  short_description: "Thiết kế và audit contextual internal links"
+  default_prompt: "Use $semantic-internal-linking to plan, write, audit, or implement contextual internal links for this site or content cluster."

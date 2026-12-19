@@ -1,0 +1,27 @@
+# Credentials: only blank .example templates are tracked
+.env
+.env.*
+*.env
+!.env.example
+!*.env.example
+
+# Local WordPress profiles, credentials and receipts
+/private-wordpress/
+/credentials/
+*.receipt.json
+
+# Real YouTube channel profiles: only the templates are tracked
+skills/*/youtube-seo-metadata/channels/*
+!skills/*/youtube-seo-metadata/channels/channel-template.md
+!skills/*/youtube-seo-metadata/channels/channel-template-cta.md
+Project-Inventory/
+
+# Local test images and generated output
+**/assets/image-optimization-check/
+/output/
+/tmp/
+
+__pycache__/
+*.pyc
+.venv/
+node_modules/

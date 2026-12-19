@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content GEO"
+  short_description: "Lập kế hoạch viết và audit Content GEO"
+  default_prompt: "Use $content-geo to plan, write, audit, or package a source-grounded GEO article; add AI Summary Box and Key Takeaways only when requested."

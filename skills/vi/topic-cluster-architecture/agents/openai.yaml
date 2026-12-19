@@ -1,0 +1,4 @@
+interface:
+  display_name: "Topic Cluster Architecture"
+  short_description: "Thiết kế page ownership và kiến trúc cluster"
+  default_prompt: "Use $topic-cluster-architecture to design or audit this site's topic clusters, page ownership, depth, URL decisions, and publishing sequence."

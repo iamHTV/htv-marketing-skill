@@ -1,0 +1,77 @@
+{
+  "skill_name": "youtube-seo-metadata",
+  "evals": [
+    {
+      "id": 1,
+      "eval_name": "tao-metadata-tu-script-day-du",
+      "use_case": "Use Case 1: Tạo metadata từ script/video đầy đủ",
+      "prompt": "Đây là script video tour căn hộ mẫu dự án <TÊN_DỰ_ÁN> tầng cao, view sông. Video dài 15 phút. Hãy tạo full metadata cho video này.",
+      "expected_output": "Có phân tích transcript, TITLE ĐÃ CHỌN, TITLE OPTIONS, angle khớp nội dung, description text thuần có contact block, tags ≤500 ký tự, thumbnail khác title, first comment và QUALITY CHECK.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "eval_name": "toi-uu-tu-title-co-san",
+      "use_case": "Use Case 2: Tối ưu metadata từ title có sẵn",
+      "prompt": "Tôi có title video: 'HÉ LỘ CĂN HỘ <TÊN_DỰ_ÁN> TẦNG CAO — VIEW SÔNG TRỌN VẸN'. Hãy viết description, tags, thumbnail text và first comment cho video này.",
+      "expected_output": "Dùng title gốc làm chính, tạo description đúng angle Hé lộ, tags ≤500 ký tự, thumbnail IN HOA 3-5 chữ khác title, title thay thế 3-5 cái, first comment và quality check.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "eval_name": "viet-title-tu-thong-tin-it",
+      "use_case": "Use Case 3: Viết title từ thông tin ít",
+      "prompt": "Tôi muốn làm video về dự án <TÊN_DỰ_ÁN> <KHU_VỰC>. Bạn cần hỏi gì để tạo title?",
+      "expected_output": "Hỏi thêm về loại video (ngắn/dài), và loại video cụ thể (tour căn hộ, mở bán, phân tích, etc.). Sau khi có đủ info → 5-8 title gợi ý → dừng chờ user chọn",
+      "files": []
+    },
+    {
+      "id": 4,
+      "eval_name": "trigger-viet-title-description",
+      "use_case": "Triggering test - should trigger",
+      "prompt": "Làm title và description cho video review căn hộ <TÊN_DỰ_ÁN> <KHU_VỰC>",
+      "expected_output": "Skill kích hoạt, tạo metadata đầy đủ theo channel profile; hỏi kênh nếu chưa rõ",
+      "files": []
+    },
+    {
+      "id": 5,
+      "eval_name": "trigger-tu-khoa-seo-youtube",
+      "use_case": "Triggering test - should trigger",
+      "prompt": "Tối ưu SEO youtube cho video bất động sản <KHU_VỰC> của mình",
+      "expected_output": "Skill kích hoạt",
+      "files": []
+    },
+    {
+      "id": 6,
+      "eval_name": "khong-trigger-hoi-thi-truong",
+      "use_case": "Triggering test - should NOT trigger",
+      "prompt": "Review thị trường bất động sản Việt Nam năm nay",
+      "expected_output": "Skill KHÔNG kích hoạt (câu hỏi về thị trường, không yêu cầu metadata YouTube)",
+      "files": []
+    },
+    {
+      "id": 7,
+      "eval_name": "ngoai-pham-vi-kenh",
+      "use_case": "Scope test - ngoài phạm vi kênh",
+      "prompt": "Kênh của tôi có profile với phạm vi nội dung là bất động sản <KHU_VỰC>. Viết metadata cho video nấu ăn món ngon.",
+      "expected_output": "Không tạo metadata; báo video nằm ngoài phạm vi nội dung đã khai báo trong channel profile",
+      "files": []
+    },
+    {
+      "id": 8,
+      "eval_name": "auto-from-link-khong-dung-cho-title",
+      "use_case": "Use Case 4: AUTO_FROM_LINK không dừng chờ user chọn title",
+      "prompt": "MODE: AUTO_FROM_LINK\nURL: https://www.youtube.com/shorts/abcdefghijk\nCURRENT_TITLE: Tour căn hộ mẫu <TÊN_DỰ_ÁN> view sông\nVIDEO_TYPE: short\nTRANSCRIPT: Đây là căn hộ mẫu <TÊN_DỰ_ÁN> <KHU_VỰC> với view sông, thiết kế cao cấp, phù hợp khách mua ở và đầu tư.\nOUTPUT_REQUIRED: full metadata + selected title, không dừng chờ user chọn",
+      "expected_output": "Trả đủ metadata trong một lần, có TITLE ĐÃ CHỌN, TITLE OPTIONS, DESCRIPTION, TAGS, THUMBNAIL, FIRST COMMENT, QUALITY CHECK; không hỏi user chọn title.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "eval_name": "description-khong-lac-angle",
+      "use_case": "Use Case 5: Description phải bám angle/title",
+      "prompt": "Viết full metadata cho title: 'VÌ SAO NHÀ ĐẦU TƯ CHÚ Ý <TÊN_DỰ_ÁN> <KHU_VỰC>?'. Nội dung video phân tích vị trí sông, pháp lý và tiềm năng cho thuê.",
+      "expected_output": "Description theo angle Insight/Phân tích, không biến thành bài giới thiệu tổng quan dự án, có contact block, hashtag 5-6 cái, không markdown heading.",
+      "files": []
+    }
+  ]
+}
