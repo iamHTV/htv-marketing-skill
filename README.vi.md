@@ -120,3 +120,7 @@ Các bài test dùng dữ liệu giả trên máy, không gọi tới website n�
 node --test ./skills/vi/wordpress-post-upload/scripts/wp-api.test.mjs ./skills/vi/wordpress-post-upload/scripts/wp-setup.test.mjs
 python -B -m unittest discover -s ./skills/vi/wordpress-image-upload/scripts -p test_optimize_webp.py
 ```
+
+## Giấy phép
+
+[MIT](LICENSE)

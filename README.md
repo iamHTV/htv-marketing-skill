@@ -120,3 +120,7 @@ The tests use local fixtures and never contact a website:
 node --test ./skills/en/wordpress-post-upload/scripts/wp-api.test.mjs ./skills/en/wordpress-post-upload/scripts/wp-setup.test.mjs
 python -B -m unittest discover -s ./skills/en/wordpress-image-upload/scripts -p test_optimize_webp.py
 ```
+
+## License
+
+[MIT](LICENSE)
